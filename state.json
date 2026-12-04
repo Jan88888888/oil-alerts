@@ -1,30 +1,35 @@
 {
- "last_sent": {},
+ "last_sent": {
+  "WTI|2|DOWN": 1796377051,
+  "WTI|4|DOWN": 1796377051
+ },
  "seen": {
-  "AAA Fuel Prices": 1796321006,
-  "America\u2019s Oil Cushion Is Back to 1982 Levels as Gulf Shipping Attacks Climb": 1796321006,
-  "ETO Markets Expands Trader Education Resources to Support Traders at Every Experience Level": 1796321006,
-  "Govt cuts petrol price, raises diesel rate for Dec 4": 1796321006,
-  "Nasdaq 100 Forecast: NDX rises amid Nvidia scrutiny, BTC tumbles": 1796321006,
-  "Oil loses $2 as US inventory build offsets Strait of Hormuz tensions": 1796321006,
-  "Oil prices retreat as rising supplies offset Gulf shipping concerns": 1796321006,
-  "Petrol Price slashed by Rs1 per litre as Diesel Price rises": 1796321006,
-  "Stock Market Today: Dow, Nasdaq Diverge; Bitcoin Slides; Huang Faces Senate (Live Coverage)": 1796321006,
-  "Stocks Pressured as Bitcoin Rout Spurs Risk-Off in Asset Markets": 1796321006,
-  "Trump Is \u201cNot Looking for an Agreement\u201d With Iran. Oil Jumped 11% in a Week, and Exxon Wins": 1796321006,
-  "US Mars crude pipe flows slump to lowest since February": 1796321006,
-  "Warren Buffett's Investing Legacy Lives On in These 4 Energy and Materials Dividend Stocks": 1796321006,
-  "West of Suez: Brent slips, LSGO cracks below $60/b": 1796321006,
-  "Why U.S. Gasoline Prices Have Plunged by Nearly $1 Per Gallon": 1796321006,
-  "Will Sustained Oil Price Strength Boost EOG's Profitability?": 1796321006,
-  "\ud83d\udcc9 Pressure on oil! Brent loses 2%": 1796321006
+  "Brent crude oil price falls as short-term sellers pressure the contract": 1796377052,
+  "Bursa Malaysia extends losses as over 700 stocks end in the red": 1796377052,
+  "Bushra Bibi refuses eye surgery while in custody, PIMS report tells IHC": 1796377052,
+  "Crude Oil Forecast: Could Renewed Strikes in Iran Take WTI Back to $90?": 1796377052,
+  "FTSE 100 today: Stocks edge up on defensives as U.S. payrolls loom": 1796377052,
+  "India's Gasoline Benchmark Falls 28% but Pain at the Pump Persists": 1796377052,
+  "Oil Extends Decline as Glut Concerns Outweigh Mideast Attacks": 1796377052,
+  "Oil Prices Dip As Supply Fears Ease, Brent Hovers At $92": 1796377052,
+  "Oil Prices Fall as U.S. Inventories Rise \u2014 Reuters": 1796377052,
+  "Oil Prices Fall as US Inventories Ease Supply Concerns": 1796377052,
+  "Oil Slips as U.S. Stockpile Build Offsets Gulf Shipping Attacks; Brent Holds Weekly Gain": 1796377052,
+  "Oil extends decline as rising US supply offsets Middle East disruptions": 1796377052,
+  "Oil futures: Crude extends losses, wipes out early-week gains": 1796377052,
+  "Oil prices slide as record US production and rising inventories outweigh Gulf shipping threats": 1796377052,
+  "Oil prices slip despite Middle East shipping attacks": 1796377052,
+  "Oil prices steady as US stockpiles ease Middle East supply concerns": 1796377052,
+  "Selling pressure persists at PSX as KSE-100 Index sheds over 1,400 points": 1796377052,
+  "Sensex Rises 527 Points, Nifty 50 Gains 0.30% Despite RBI\u2019s 50-Basis-Point Rate Hike": 1796377052,
+  "Stocks drop as AI jitters return, bitcoin extends fall on encryption fear By Reuters": 1796377052
  },
  "zones": {
   "Brent|1": null,
   "Brent|2": null,
   "Brent|4": null,
-  "WTI|1": null,
-  "WTI|2": null,
+  "WTI|1": "OVERSOLD",
+  "WTI|2": "OVERSOLD",
   "WTI|4": null
  }
 }
