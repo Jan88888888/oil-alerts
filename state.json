@@ -1,15 +1,33 @@
 {
- "last_sent": {},
+ "last_sent": {
+  "Brent|2|UP": 1796615123,
+  "Brent|4|UP": 1796615123
+ },
  "seen": {
   "Asia Turns to Coal as Europe Is Forced to Buy Expensive LNG": 1796596121,
-  "Energy briefs\u2013downed fighter jet and other happenings in the Middle East": 1796596121
+  "Asian Stocks Mixed as Nikkei Slips and Kospi Pares Early Gains": 1796615124,
+  "Brent, WTI crude rise slightly as traders weigh supply recovery against Middle East risks": 1796615124,
+  "Dow Jones Futures Fall As 23-Hour Stock Market Trading Begins; Nvidia In Focus": 1796615124,
+  "Energy briefs\u2013downed fighter jet and other happenings in the Middle East": 1796596121,
+  "Naira weakens to N1,385.57/$, external reserves fall to $53.31b": 1796615124,
+  "Oil Has Stopped Fearing Hormuz. It Should Fear the Pipeline": 1796615124,
+  "Oil Steady After Two-Day Drop as Middle East Hostilities Persist": 1796615124,
+  "Oil holds above $91 as Middle East shipping attacks fuel supply concerns": 1796615124,
+  "Oil prices edged lower at the start of the week, with experts forecasting a further decline.": 1796615124,
+  "Oil prices extend losses for third session as supply concerns ease": 1796615124,
+  "Oil slips for third session on concerns about rising supplies, US economy": 1796615124,
+  "Pullbacks Continue On NGX Amid New Listing, Profit Booking Ahead Of Year End Repositioning": 1796615124,
+  "Resistance to world gold prices": 1796615124,
+  "Trade Setup for Today: Wall Street Tech Slump and GIFT Nifty Dip Signal Cautious Start as of December 7, 2026": 1796615124,
+  "WTI and Brent Crude Oil Prices Jump as Saudi-Yemen Tensions Escalate Before Fed Rate Decision": 1796615124,
+  "WTI rebounds to near $83.50 amid ongoing Middle East tensions": 1796615124
  },
  "zones": {
   "Brent|1": null,
   "Brent|2": null,
   "Brent|4": null,
   "WTI|1": null,
-  "WTI|2": "OVERSOLD",
+  "WTI|2": null,
   "WTI|4": null
  }
 }
