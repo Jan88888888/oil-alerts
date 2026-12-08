@@ -4,31 +4,19 @@
   "Brent|4|UP": 1796615123
  },
  "seen": {
-  "Azio AI Holdings, Inc. Received Nasdaq Minimum Bid Price Notification and Adjourned Annual Meeting Regarding Conversion Proposal": 1796653048,
-  "Crude Climbs as Tanker Strikes Renew Supply Fears": 1796653048,
-  "Energy & Utilities Roundup: Market Talk": 1796653048,
-  "Enterprise to Participate in Investor Conferences": 1796653048,
-  "FTSE 100 today: Stocks extend losses as miners, banks drag": 1796653048,
-  "Global oil prices fall despite ongoing Middle East conflict": 1796653048,
-  "Haleon plc Announces Transactions in Own Shares": 1796653048,
-  "Iran ammonia units shut as winter gas curtailments bite": 1796653048,
-  "MCX gold fall to \u20b91.29 lakh, silver down 2% amid cautious sentiment; how did Titan, PC Jeweller shares end today?": 1796653048,
-  "Nasdaq Futures Slump as Tesla Falls After Calling Off SpaceX Merger Talks; Nvidia Stock Continues to Decline": 1796653048,
-  "News Corporation files daily share buy-back notifications for Class A and Class B common stock": 1796653048,
-  "Oil Price Forecast: WTI and Brent Stay Range-Bound as Risks Mount": 1796653048,
-  "Oil Prices Pare Gains as Traders Weigh Renewed Middle East Supply Concerns": 1796653048,
-  "Oil futures: Crude higher after fresh wave of tanker strikes": 1796653048,
-  "Silver prices today, Monday, December 7, 2026: Silver prices rose after Nov. jobs report, but have settled lower": 1796653048,
-  "TSX futures  rise on oil rebound; BoC rate call looms": 1796653048,
-  "Take the Zacks Approach to Beat the Markets: GE, HD & APG": 1796653048,
-  "Update: US Equity Futures Mostly Lower Pre-Bell as Traders Anticipate Fed Rate Decision This Week": 1796653048
+  "Carlyle-Backed Avenrock to Buy Artis in Major Alberta Shale Oil Deal": 1796701164,
+  "Fuel prices today, December 8th: Global prices decrease, domestic prices await adjustment.": 1796701164,
+  "Oil Price Today (December 8): Brent crude dips below $90, down for 4th day as supply outweighs attacks; an": 1796701164,
+  "Oil prices fell nearly 2% amid mixed signals about supply.": 1796701164,
+  "Oil slips for 4th straight session as resilient Gulf exports weigh": 1796701164,
+  "Trade Setup for Today: Wall Street Pullback Weighs on Sentiment as GIFT Nifty Holds Flat as of December 8, 2026": 1796701164
  },
  "zones": {
   "Brent|1": null,
   "Brent|2": null,
   "Brent|4": null,
-  "WTI|1": null,
-  "WTI|2": null,
+  "WTI|1": "OVERSOLD",
+  "WTI|2": "OVERSOLD",
   "WTI|4": null
  }
 }
