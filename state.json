@@ -1,14 +1,9 @@
 {
- "last_sent": {
-  "Brent|2|DOWN": 1796982502,
-  "Brent|4|DOWN": 1796982502,
-  "WTI|2|DOWN": 1796982501,
-  "WTI|4|DOWN": 1796982501
- },
+ "last_sent": {},
  "seen": {
-  "Oil Price Today: Brent $84.77, Lowest Settle Since August": 1797145897,
-  "Oil Prices Fall More Than 7% On Hopes Of Iran War De-escalation": 1797145897,
-  "US Stock Market Rises on Tech Sector Rebound": 1797145897
+  "Exxon Hits 1.1 Million Bpd in Guyana, but Its Newest Block Is in Limbo": 1797202453,
+  "Oil crashes up to 6% as peace hopes, shifting politics shake energy markets": 1797202453,
+  "Will a global tanker shortage eventually constrain crude oil production?": 1797202453
  },
  "zones": {
   "Brent|1": "OVERSOLD",
