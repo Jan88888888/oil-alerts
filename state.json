@@ -1,16 +1,40 @@
 {
- "last_sent": {},
+ "last_sent": {
+  "Brent|2|UP": 1797244234,
+  "Brent|4|UP": 1797244234,
+  "WTI|2|UP": 1797244232,
+  "WTI|4|UP": 1797244232
+ },
  "seen": {
-  "Exxon Hits 1.1 Million Bpd in Guyana, but Its Newest Block Is in Limbo": 1797202453,
-  "Oil crashes up to 6% as peace hopes, shifting politics shake energy markets": 1797202453,
-  "Will a global tanker shortage eventually constrain crude oil production?": 1797202453
+  "APA Corporation Common Stock (APA) Stock Price and Data": 1797244235,
+  "BCA Research sees $80 floor for Brent despite oil selloff": 1797244235,
+  "BPCL, HPCL, ONGC to Asian Paints: Crude oil price below $90; impact on Indian stocks, sectors, outlook | What lies ahead": 1797244235,
+  "Brent Supply Surplus Weighs on Prices. Forecast as of 14.12.2026": 1797244235,
+  "Brent crude technical analysis: Consolidation near $85.1 support as seller pressure persists": 1797244235,
+  "Cmb.Tech: 3 Key Takeaways for Long-Term Investors": 1797244235,
+  "Crude Oil Rebounds on Saudi Supply Risks, West Asia Tensions": 1797244235,
+  "Dalal Street Ends In Red Amid Selling Pressure: Sensex 200 Points Down, Nifty Below 25,900": 1797244235,
+  "European gas slides to 2-month lows as amid Houthi strikes and grid strain": 1797244235,
+  "Exxon to approve $45 billion investment in two LNG projects": 1797244235,
+  "Goldman Sachs Says Global Oil Demand Takes Big Hit, Sees Risks to Price Forecast": 1797244235,
+  "Iraq Vows to Stay in OPEC as It Pushes for Higher Oil Production": 1797244235,
+  "Mining shares fell as gold, silver and copper p...": 1797244235,
+  "Oil Nudges Higher After Friday\u2019s Losses Amid Surplus Prospects, Gulf Risks": 1797244235,
+  "Oil Prices Recover From Four-Month Lows as Global Supply Outlook Remains in Focus": 1797244235,
+  "Oil Prices Recover From Four-Month Lows as Middle East Tensions Sustain Supply Concerns": 1797244235,
+  "Oil prices rebound as Middle East attacks raise supply fears": 1797244235,
+  "Oil rebounds from 4-month lows on continued attacks in Middle East": 1797244235,
+  "Rolls-Royce share price is soaring: here\u2019s why it is on the cusp of more gains": 1797244235,
+  "Selling pressure keeps FBM KLCI in the red for 10th straight day": 1797244235,
+  "Stock Futures Rise to Kick Off Last Big Week of 2026": 1797244235,
+  "WTI crude oil price outlook: Indecisive trend persists as resistance caps upside": 1797244235
  },
  "zones": {
-  "Brent|1": "OVERSOLD",
-  "Brent|2": "OVERSOLD",
+  "Brent|1": null,
+  "Brent|2": null,
   "Brent|4": null,
-  "WTI|1": "OVERSOLD",
-  "WTI|2": "OVERSOLD",
+  "WTI|1": null,
+  "WTI|2": null,
   "WTI|4": "OVERSOLD"
  }
 }
