@@ -1,21 +1,37 @@
 {
  "last_sent": {
-  "WTI|2|UP": 1797459921,
-  "WTI|4|UP": 1797459921
+  "Brent|2|UP": 1797475302,
+  "Brent|4|UP": 1797475302,
+  "WTI|2|UP": 1797475301,
+  "WTI|4|UP": 1797475301
  },
  "seen": {
+  "Asian Stocks Rebound as Japan and South Korea Track Wall Street Tech Rally": 1797475303,
   "Commodity markets split on 24/7 trading as crypto platforms gain ground": 1797459924,
   "Crude Prices Surge as Iran Broadens Attacks on Persian Gulf Shipping": 1797459924,
+  "Did Analyst Coverage Just Shift HF Sinclair (DINO) Investment Narrative?": 1797475303,
   "Dollar Soars on Crude Oil Strength and Higher T-Note Yields": 1797459924,
   "Evening digest: Apple sign $8.5B deal with Micron, US states sue AI giants": 1797459924,
   "How major US stock indexes fared Wednesday 12/16/2026": 1797459924,
+  "Malaysia drops prices for unsubsidised fuel for week of Dec 17 to 23, Money News": 1797475303,
+  "Murphy Oil (MUR) Stock Sees Modest Fair Value Cut As Analysts Split On 2027": 1797475303,
+  "Near $78.50: WTI remains steady amid Gulf tanker attacks and unexpected US stock draw": 1797475303,
+  "News by CNBC TV18 on TradingView, 2026-12-17 \u2014 cnbctv:418ff1ce4094b:0": 1797475303,
+  "Oil Price Today (December 17): Brent crude rises to $87 as fresh strikes raise supply worries. What are ex": 1797475303,
+  "Oil extended gains after Brent\u2019s strongest dail...": 1797475303,
+  "Oil prices rise as Middle East tanker attacks revive supply concerns By Reuters": 1797475303,
+  "Palm oil hits 1-month high on demand hopes": 1797475303,
+  "Selling Brent and WTI Crude Oil Price Jump After Tanker Attacks and Inventory Draw": 1797475303,
   "Selling Brent and WTI Crude Oil Recovery After Tanker Attacks and Inventory Draw": 1797459924,
   "TSX Closer: Index Nudges Higher As Technology And Base Metal Stocks Lead Gains": 1797459924,
   "The Great Paper Oil Glut: Why Wall Street\u2019s 2027 Surplus Narrative Collides With Physical Reality - TalkMarkets": 1797459924,
   "Toronto Stocks Found Their Footing As Oil Bounced Back": 1797459924,
   "US Equity Markets End Higher Amid Rise in Mega-Cap Semiconductor Stocks": 1797459924,
+  "US Market Trends (December 17): Chip Stocks Stage Strong Rebound, Philadelphia Semiconductor Index Surges Nearly 6%, Mi\u2026": 1797475303,
   "US Market Wrap: Tech rebounds ahead of Micron earnings": 1797459924,
+  "WTI holds ground near $78.50 amid Gulf tanker attacks, surprise US draw | FXStreet": 1797475303,
   "Wall Street Climbs Together on AI Semiconductor Strength... Nasdaq Up 1.5%": 1797459924,
+  "[MARKET ANALYSIS] Oil prices extend on the prior day's rebound amid ongoing Middle East tensions and following weekly inventory data": 1797475303,
   "[New York Stock Market] All Three Indexes Close Higher on Tech Stock Surge... Nasdaq Up 1.48%": 1797459924,
   "investingLive Americas FX news wrap 16 Dec: Nasdaq rebounds as the dollar. yields and oil climb": 1797459924
  },
@@ -24,7 +40,7 @@
   "Brent|2": null,
   "Brent|4": null,
   "WTI|1": "OVERBOUGHT",
-  "WTI|2": null,
+  "WTI|2": "OVERBOUGHT",
   "WTI|4": null
  }
 }
