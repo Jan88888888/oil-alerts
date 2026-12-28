@@ -1,11 +1,21 @@
 {
- "last_sent": {},
+ "last_sent": {
+  "Brent|2|DOWN": 1798421569,
+  "Brent|4|DOWN": 1798421569,
+  "WTI|2|DOWN": 1798421567,
+  "WTI|4|DOWN": 1798421567
+ },
  "seen": {
-  "Delaware gas price decline continues as new year approaches": 1798391279,
+  "Brent slips below $90; Oil falls as Trump focuses on economic pressure on Iran": 1798421570,
   "Energy & Utilities Roundup: Market Talk": 1798406803,
-  "Energy Stocks Are Up 43% And Still The Cheapest": 1798391279,
+  "Global Oil Prices Under Pressure Post-Holiday as WTI Crude Falls Below $80 Mark Again": 1798421570,
+  "Oil Price Today: Brent Falls 3.5% to $90.65 as Trump Cools Iran Fears: What It Means for Petrol Prices": 1798421570,
+  "Oil Prices Today: Brent Crude Falls Below $90, But Tanker Attacks Keep Middle East Supply Fears Alive": 1798421570,
+  "Oil slips below $90 as Iran rules out talks, Hormuz attacks persist": 1798421570,
   "Trump-Driven Tanker ETF Turns 10 Million Won Into 370 Million": 1798406803,
-  "Why America Can't Build Its Way out of the Global Refining Squeeze": 1798406803
+  "WTI and Brent Crude Oil Prices Slip and 2027 Outlook Turns Bearish on Supply-Demand and Geopolitics": 1798421570,
+  "Why America Can't Build Its Way out of the Global Refining Squeeze": 1798406803,
+  "Why won't oil prices skyrocket in 2026 despite the Hormuz tensions, and what will 2027 be like?": 1798421570
  },
  "zones": {
   "Brent|1": null,
