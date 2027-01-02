@@ -1,17 +1,11 @@
 {
- "last_sent": {
-  "Brent|2|UP": 1798695471,
-  "Brent|4|UP": 1798695471,
-  "WTI|2|UP": 1798695470,
-  "WTI|4|UP": 1798695470
- },
+ "last_sent": {},
  "seen": {
-  "3 Stocks Retail Investors Are Using To Hedge Oil Price Risk Now": 1798858637,
-  "Crypto Market Today, Jan. 1: Bitcoin Starts 2027 in the Red After a Brutal Year. Can Crypto Stage a Comeback?": 1798843586,
-  "Democrats Prepare to Challenge Trump's Grip on US Foreign Policy": 1798843586,
-  "Market Wrap: Oil Prices Mixed On Weak US Demand Outlook, Supply Risk": 1798858637,
-  "Oil Price Today: Brent Slips Back to $90 After Topping $91 as Hormuz Attack Kills Sailor and Iran Sets Terms": 1798843586,
-  "U.S., Israel Resume Strikes on Iran; Korea Calls Emergency Oil Meeting": 1798858637
+  "3 Tanker Stocks Carry Different Risks as Oil Routes Come Under Scrutiny": 1798884518,
+  "International oil prices surge 7%... Brent crude exceeds $90": 1798884518,
+  "Iran Airstrikes Drive Oil Prices Higher Amid Supply Fears": 1798884518,
+  "Mother of All Bombs: US MOAB Strike on Iran Raises Fears of $100 Oil": 1798884518,
+  "US-Iran war, Dubai strike impact on Indian OMC Stocks: Indian Oil, BPCL, HPCL in focus on Monday; crude hits $90/barrel": 1798884518
  },
  "zones": {
   "Brent|1": "OVERBOUGHT",
